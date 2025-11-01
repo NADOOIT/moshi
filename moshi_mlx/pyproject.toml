@@ -3,14 +3,14 @@ name = "moshi_mlx"
 requires-python = ">= 3.10"
 description = "Moshi is moshi, but running on macOS"
 dependencies = [
-    "numpy >= 2.1.0, < 2.3",
+    "numpy >= 1.26, < 2.0",
     "safetensors >= 0.4.0, < 0.6",
-    "huggingface-hub >= 0.24, < 0.29",
+    "huggingface-hub >= 0.24, < 0.38",
     "rustymimi == 0.4.1",
     "sentencepiece == 0.2",
     "sounddevice == 0.5",
     "sphn >= 0.2.0, < 0.3.0",
-    "mlx >= 0.26.0, < 0.27",
+    "mlx >= 0.18.0, < 0.28",
     "aiohttp>=3.10.5, <3.12",
 ]
 authors = [{name="Laurent Mazaré", email="laurent@kyutai.org"}]
